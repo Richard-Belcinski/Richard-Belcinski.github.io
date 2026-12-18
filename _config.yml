@@ -1,0 +1,17 @@
+title: Richard Belcinski
+description: >-
+  Notes, projects and experiments.
+theme: minima
+url: "https://Richard-Belcinski.github.io"
+baseurl: ""
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - publish.sh
+  - README.md
